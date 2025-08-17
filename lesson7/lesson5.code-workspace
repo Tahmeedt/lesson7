@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../lesson5"
+		},
+		{
+			"path": "../Forms"
+		},
+		{
+			"path": "../lesson6"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lesson6"
+	}
+}
